@@ -59,10 +59,10 @@
 | Repo | What it is |
 |---|---|
 | [`helmfile-action`](https://github.com/saipavan9/helmfile-action) | GitHub Action for Helmfile-based Kubernetes deployments |
-| [`eks-platform-blueprint`](https://github.com/saipavan9/eks-platform-blueprint) | EKS + Terraform + ArgoCD + observability stack — production reference |
+| [`eks-platform-blueprint`](https://github.com/saipavan9/eks-platform-blueprint) | EKS + Terraform + ArgoCD + observability stack. Production reference |
 | [`ci-cd-build-optimisation`](https://github.com/saipavan9/ci-cd-build-optimisation) | ECR layer caching + Docker optimisation case study |
 | [`observability-stack`](https://github.com/saipavan9/observability-stack) | Loki + Grafana + Tempo + Prometheus config with dashboards |
-| [`eks-infrastructure-challenge`](https://github.com/saipavan9/eks-infrastructure-challenge) | Infrastructure engineering challenge — Terraform + Kubernetes on AWS |
+| [`eks-infrastructure-challenge`](https://github.com/saipavan9/eks-infrastructure-challenge) | Infrastructure engineering challenge with Terraform + Kubernetes on AWS |
 | [`platform-engineering-toolkit`](https://github.com/saipavan9/platform-engineering-toolkit) | Go + Python CLI tools for AWS cost analysis and infra automation |
 
 ---
